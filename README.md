@@ -39,8 +39,8 @@ Formado em Ciência da Computação pela Universidade Federal do Ceará, atuo co
 
 <div align="center">
   <a href="https://github.com/WermesonRocha">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=WermesonRocha&show_icons=true&theme=dracula&include_all_commits=true&count_private=true&hide_border=true" alt="Estatísticas do GitHub de Wermeson Rocha com classificação" />
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=WermesonRocha&layout=compact&langs_count=7&theme=dracula&hide_border=true" alt="Linguagens mais usadas por Wermeson Rocha" />
+    <img height="180em" src="./profile/stats.svg" alt="Estatísticas do GitHub de Wermeson Rocha com classificação" />
+    <img height="180em" src="./profile/top-langs.svg" alt="Linguagens mais usadas por Wermeson Rocha" />
   </a>
 </div>
 
