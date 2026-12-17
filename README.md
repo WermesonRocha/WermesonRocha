@@ -1,31 +1,46 @@
 # Saudações, Wermeson Rocha! 🤙🏿
 
-Formado em Ciência da Computação pela Universidade Federal do Ceará, atuo como desenvolvedor fullstack. Tenho experiência em diversas linguagens e frameworks, e estou sempre em busca de novos desafios e oportunidades para aprender e crescer profissionalmente.
+Formado em Ciência da Computação pela Universidade Federal do Ceará, atuo como desenvolvedor fullstack. Tenho experiência em aplicações web, APIs, apps mobile, automações e infraestrutura em containers, com foco em TypeScript, Node.js, React, Python e Docker. Estou sempre em busca de novos desafios e oportunidades para aprender e crescer profissionalmente.
 
 ## 🚀 Habilidades Técnicas
 
 <div style="display: flex; flex-wrap: wrap;">
-  <img align="center" alt="Java" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" />
-  <img align="center" alt="JavaScript" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="TypeScript" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-plain.svg">
-  <img align="center" alt="React" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
-  <img align="center" alt="HTML5" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="CSS3" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="PHP" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" />
-  <img align="center" alt="MySQL" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" />
-  <img align="center" alt="Docker" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" />
+  <img align="center" alt="TypeScript" title="TypeScript" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-plain.svg" />
+  <img align="center" alt="JavaScript" title="JavaScript" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-plain.svg" />
+  <img align="center" alt="Python" title="Python" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" />
+  <img align="center" alt="Java" title="Java" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" />
+  <img align="center" alt="PHP" title="PHP" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" />
+  <img align="center" alt="React" title="React" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" />
+  <img align="center" alt="Next.js" title="Next.js" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" />
+  <img align="center" alt="React Native" title="React Native" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/reactnative/reactnative-original.svg" />
+  <img align="center" alt="Node.js" title="Node.js" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" />
+  <img align="center" alt="NestJS" title="NestJS" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-original.svg" />
+  <img align="center" alt="HTML5" title="HTML5" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" />
+  <img align="center" alt="CSS3" title="CSS3" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" />
+  <img align="center" alt="Tailwind CSS" title="Tailwind CSS" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" />
+  <img align="center" alt="MongoDB" title="MongoDB" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" />
+  <img align="center" alt="MySQL" title="MySQL" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" />
+  <img align="center" alt="Redis" title="Redis" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" />
+  <img align="center" alt="Docker" title="Docker" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" />
+  <img align="center" alt="Git" title="Git" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
+  <img align="center" alt="Playwright" title="Playwright" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/playwright/playwright-original.svg" />
 </div>
 
 ## 📂 Projetos em Destaque
 
-- [**PizzaShop**]([https://github.com/WermesonRocha/projeto1](https://github.com/WermesonRocha/PizzaShop)): Um sistema completo de gerenciamento de pizzarias que permite o controle de pedidos.
-- [**Greenfy**]([https://github.com/WermesonRocha/projeto2](https://github.com/WermesonRocha/greenfy)): API RESTful para o gerenciamento de tarefas.
+- [**Guia Comercial**](https://github.com/TonFabian/guia-comercial): Diretório de negócios com app mobile em Expo/React Native, painel administrativo em React/Vite e API REST em Express + MongoDB.
+- **FlixWave** *(repositório privado)*: Player de mídia web com catálogo local, streaming HLS, pipeline assíncrono com Bull/BullMQ, cache híbrido e Docker.
+- [**SEI Insights**](https://github.com/WermesonRocha/sei-insights): Automação em Python que acompanha processos públicos do SEI/ColaboraGov, interpreta despachos por regras determinísticas e gera planilha XLSX + SQLite.
+- **Email API** *(repositório privado)*: API em NestJS + BullMQ/Redis para enfileiramento e envio de e-mails, com retry, DLQ e callbacks assinados por HMAC.
+- [**PizzaShop**](https://github.com/WermesonRocha/PizzaShop): Aplicação web para cadastro de restaurantes e gerenciamento de pedidos.
+- [**Greenfy**](https://github.com/WermesonRocha/greenfy): API RESTful para gerenciamento de tarefas (To-Do List), construída com NestJS.
 
 ## 📊 Estatísticas do GitHub
 
-<div align="start">
+<div align="center">
   <a href="https://github.com/WermesonRocha">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=WermesonRocha&layout=compact&langs_count=7&theme=dracula&hide_border=true"/>
+    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=WermesonRocha&show_icons=true&theme=dracula&include_all_commits=true&count_private=true&hide_border=true" alt="Estatísticas do GitHub de Wermeson Rocha com classificação" />
+    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=WermesonRocha&layout=compact&langs_count=7&theme=dracula&hide_border=true" alt="Linguagens mais usadas por Wermeson Rocha" />
   </a>
 </div>
 
